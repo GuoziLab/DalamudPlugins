@@ -2,18 +2,18 @@
   {
     "Name": "潛艦後勤系統",
     "InternalName": "SubLogistics",
-    "Author": "Yang0555",
+    "Author": "YangGuozi",
     "Punchline": "兩台電腦聯動，自動收潛艇首飾",
     "Description": "1 號機跑點收貨，2 號機依序換角交貨。需要 Lifestream、AutoRetainer、Dropbox。",
     "AssemblyVersion": "0.12.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/Yang0555/DalamudPlugins",
+    "RepoUrl": "https://github.com/GuoziLab/DalamudPlugins",
     "LastUpdate": 1798652027,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Yang0555/DalamudPlugins/releases/download/SubLogistics-0.12.0.0/SubLogistics.zip",
-    "DownloadLinkUpdate": "https://github.com/Yang0555/DalamudPlugins/releases/download/SubLogistics-0.12.0.0/SubLogistics.zip",
-    "DownloadLinkTesting": "https://github.com/Yang0555/DalamudPlugins/releases/download/SubLogistics-0.12.0.0/SubLogistics.zip"
+    "DownloadLinkInstall": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.12.0.0/SubLogistics.zip",
+    "DownloadLinkUpdate": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.12.0.0/SubLogistics.zip",
+    "DownloadLinkTesting": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.12.0.0/SubLogistics.zip"
   }
 ]

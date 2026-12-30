@@ -5,5 +5,5 @@
 在 `/xlsettings` 的「試驗性功能」加入這個網址：
 
 ```
-https://raw.githubusercontent.com/Yang0555/DalamudPlugins/main/pluginmaster.json
+https://raw.githubusercontent.com/GuoziLab/DalamudPlugins/main/pluginmaster.json
 ```
