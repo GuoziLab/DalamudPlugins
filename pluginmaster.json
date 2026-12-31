@@ -5,15 +5,16 @@
     "Author": "YangGuozi",
     "Punchline": "主帳號和潛艇帳號聯動，自動收潛艇首飾、補潛艇燃料",
     "Description": "主帳號和潛艇帳號自動碰面交易，把潛艇角色的沉船首飾收到主帳號，也能補潛艇燃料。兩個帳號都要裝。需要 Lifestream、AutoRetainer、Dropbox。",
-    "AssemblyVersion": "0.16.3.0",
+    "AssemblyVersion": "0.16.4.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/GuoziLab/DalamudPlugins",
-    "LastUpdate": 1798689018,
+    "LastUpdate": 1798692172,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.3.0/SubLogistics.zip",
-    "DownloadLinkUpdate": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.3.0/SubLogistics.zip",
-    "DownloadLinkTesting": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.3.0/SubLogistics.zip"
+    "DownloadLinkInstall": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.4.0/SubLogistics.zip",
+    "DownloadLinkUpdate": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.4.0/SubLogistics.zip",
+    "DownloadLinkTesting": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.4.0/SubLogistics.zip",
+    "Changelog": "- 開始前的名單會列出主帳號會用到哪幾隻、各自做什麼\n- 「只重做這幾隻」做完後，主帳號也會自動回家\n- 紀錄裡有問題、後來補做成功的，會改成綠字「已補做」\n- 紀錄頁分成「每一趟」和「詳細過程」兩個小分頁，不用把視窗拉大\n- 跨界搬東西時，回家後更快換到下一隻"
   }
 ]
