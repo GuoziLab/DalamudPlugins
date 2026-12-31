@@ -3,17 +3,17 @@
     "Name": "潛艦後勤系統",
     "InternalName": "SubLogistics",
     "Author": "YangGuozi",
-    "Punchline": "兩台電腦聯動，自動收潛艇首飾、補潛艇燃料",
-    "Description": "用兩台電腦，自動把潛艇角色的沉船首飾收到主帳號，也能補潛艇燃料。需要 Lifestream、AutoRetainer、Dropbox。",
-    "AssemblyVersion": "0.15.0.0",
+    "Punchline": "主帳號和潛艇帳號聯動，自動收潛艇首飾、補潛艇燃料",
+    "Description": "主帳號和潛艇帳號自動碰面交易，把潛艇角色的沉船首飾收到主帳號，也能補潛艇燃料。兩個帳號都要裝。需要 Lifestream、AutoRetainer、Dropbox。",
+    "AssemblyVersion": "0.16.3.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/GuoziLab/DalamudPlugins",
-    "LastUpdate": 1798680654,
+    "LastUpdate": 1798689018,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.15.0.0/SubLogistics.zip",
-    "DownloadLinkUpdate": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.15.0.0/SubLogistics.zip",
-    "DownloadLinkTesting": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.15.0.0/SubLogistics.zip"
+    "DownloadLinkInstall": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.3.0/SubLogistics.zip",
+    "DownloadLinkUpdate": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.3.0/SubLogistics.zip",
+    "DownloadLinkTesting": "https://github.com/GuoziLab/DalamudPlugins/releases/download/SubLogistics-0.16.3.0/SubLogistics.zip"
   }
 ]
